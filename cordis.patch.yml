@@ -1,0 +1,17 @@
+- insert:
+    - id: ssh-remote
+      name: '@zzzever/deepseek-harness-ssh-remote'
+# The right-sidebar terminal can only launch a configured/discovered shell, so
+# its shell profile is this dispatcher: it starts the recorded remote directory
+# when one is active and the local PowerShell otherwise. The plugin rewrites
+# %USERPROFILE%\.dsh\ssh-terminal-target.cmd whenever the active remote
+# directory changes, and cmd.exe expands %USERPROFILE% for this user.
+- id: terminal-controller
+  name: "@deepseek-ai/dsh-api-terminal-controller"
+  config:
+    shell:
+      path: cmd.exe
+      name: SSH 远程目录
+      args:
+        - /c
+        - '%USERPROFILE%\.dsh\ssh-terminal.cmd'

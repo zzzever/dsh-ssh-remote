@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "SSH remote directories",
+    "description": "Adds an SSH remote directories panel to the left sidebar. Save SSH hosts, connect with a key or ssh-agent, browse remote folders, pin a remote working directory, and let the agent run commands there with the ssh_run tool. The remote filesystem is not mounted locally, so local read/write/edit/glob/grep tools do not see it, and passwords are not stored.",
+    "detail": "docs/DETAIL.md"
+  }
+}

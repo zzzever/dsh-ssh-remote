@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "SSH 远程目录",
+    "description": "在左侧栏加入“SSH 远程目录”面板：保存 SSH 主机，使用密钥或 ssh-agent 连接，浏览远程目录，并固定一个远程工作目录，让助手通过 ssh_run 工具在该目录执行命令。远程文件系统不会挂载到本地，本地 read/write/edit/glob/grep 工具看不到远程文件；插件不保存密码。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
