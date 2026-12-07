@@ -2,6 +2,8 @@
 
 SSH remote directories for the [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) Web GUI.
 
+Source: https://github.com/zzzever/dsh-ssh-remote · Package: `@zzzever/deepseek-harness-ssh-remote` on GitHub Packages.
+
 ## Summary
 
 Adds **SSH 远程目录 / SSH remote directories** to the left sidebar. From that panel a user saves SSH hosts, connects through the local OpenSSH client, browses remote POSIX directories, pins one remote directory as the remote working directory, and lets the agent run commands there through the `ssh_run` tool.
